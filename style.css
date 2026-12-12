@@ -1,0 +1,10 @@
+:root{color-scheme:dark}
+body{margin:0;background:#000;color:#f2f2f2;font:16px/1.7 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif}
+main{max-width:42rem;margin:auto;padding:24px 16px 64px}
+h1{font-size:26px;line-height:1.2;margin:8px 0 16px}
+h2{font-size:18px;margin:28px 0 6px}
+p,li{color:#d6d6d6}
+a{color:#91e3a7}
+.lang{display:flex;gap:16px;font-size:14px}
+hr{border:0;border-top:1px solid #2c2c2e;margin:48px 0}
+.mark{display:block;width:56px;height:56px;border-radius:13px;margin-top:8px}
